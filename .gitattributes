@@ -1,11 +1,1 @@
-<<<<<<< HEAD
-# Auto detect text files and perform LF normalization
-* text=auto
-=======
-# Enforce Unix newlines
-* text=auto eol=lf
-
-# Ignores for analysis is used to produce the language stats bar which displays the languages percentages
-plugins/* linguist-vendored=true
-docs/* linguist-vendored=true
->>>>>>> b4d0800 (Initial commit)
+# Enforce Unix newlines`r`n* text=auto eol=lf`r`n`r`n# Ignores for analysis is used to produce the language stats bar which displays the languages percentages`r`nplugins/* linguist-vendored=true`r`ndocs/* linguist-vendored=true
